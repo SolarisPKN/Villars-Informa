@@ -4,13 +4,13 @@
   "source": {
     "repository": "https://github.com/SolarisPKN/SolarisPKN-Transport",
     "databasePath": "horarios.db",
-    "databaseSha256": "a67425f07b38485e08056d7b4491a275312cfa2ae6d0f4d59d4e4fa51c680d36",
-    "updatedAt": "2026-11-29T17:56:16Z"
+    "databaseSha256": "502f9406f654a27103de068ace07ffe8935acf15da415856da35a78766fc1ba6",
+    "updatedAt": "2026-11-30T22:41:03Z"
   },
   "stats": {
     "routes": 6,
     "schedules": 56,
-    "times": 5524
+    "times": 5530
   },
   "routes": [
     {
@@ -31,7 +31,7 @@
           },
           "direction": "Cañuelas",
           "updateMethod": "Estimado",
-          "updatedAt": "2026-11-29T17:56:15Z",
+          "updatedAt": "2026-11-30T22:41:03Z",
           "services": [
             {
               "id": 185,
@@ -172,7 +172,7 @@
           },
           "direction": "Marcos Paz",
           "updateMethod": "Estimado",
-          "updatedAt": "2026-11-29T17:56:15Z",
+          "updatedAt": "2026-11-30T22:41:03Z",
           "services": [
             {
               "id": 189,
@@ -299,7 +299,7 @@
           },
           "direction": "Cañuelas",
           "updateMethod": "Estimado",
-          "updatedAt": "2026-11-29T17:56:15Z",
+          "updatedAt": "2026-11-30T22:41:03Z",
           "services": [
             {
               "id": 193,
@@ -486,7 +486,7 @@
           },
           "direction": "Marcos Paz",
           "updateMethod": "Estimado",
-          "updatedAt": "2026-11-29T17:56:15Z",
+          "updatedAt": "2026-11-30T22:41:03Z",
           "services": [
             {
               "id": 199,
@@ -659,7 +659,7 @@
           },
           "direction": "Cañuelas",
           "updateMethod": "Estimado",
-          "updatedAt": "2026-11-29T17:56:15Z",
+          "updatedAt": "2026-11-30T22:41:03Z",
           "services": [
             {
               "id": 205,
@@ -800,7 +800,7 @@
           },
           "direction": "Marcos Paz",
           "updateMethod": "Estimado",
-          "updatedAt": "2026-11-29T17:56:15Z",
+          "updatedAt": "2026-11-30T22:41:03Z",
           "services": [
             {
               "id": 209,
@@ -942,7 +942,7 @@
           },
           "direction": "Luján",
           "updateMethod": "Manual",
-          "updatedAt": "2026-11-29T17:56:15Z",
+          "updatedAt": "2026-11-30T22:41:03Z",
           "services": [
             {
               "id": 213,
@@ -1079,7 +1079,7 @@
           },
           "direction": "Marcos Paz",
           "updateMethod": "Estimado",
-          "updatedAt": "2026-11-29T17:56:15Z",
+          "updatedAt": "2026-11-30T22:41:03Z",
           "services": [
             {
               "id": 215,
@@ -1202,7 +1202,7 @@
           },
           "direction": "Luján",
           "updateMethod": "Manual",
-          "updatedAt": "2026-11-29T17:56:15Z",
+          "updatedAt": "2026-11-30T22:41:03Z",
           "services": [
             {
               "id": 217,
@@ -1413,7 +1413,7 @@
           },
           "direction": "Marcos Paz",
           "updateMethod": "Estimado",
-          "updatedAt": "2026-11-29T17:56:16Z",
+          "updatedAt": "2026-11-30T22:41:03Z",
           "services": [
             {
               "id": 221,
@@ -1568,7 +1568,7 @@
           },
           "direction": "Luján",
           "updateMethod": "Manual",
-          "updatedAt": "2026-11-29T17:56:16Z",
+          "updatedAt": "2026-11-30T22:41:03Z",
           "services": [
             {
               "id": 225,
@@ -1705,7 +1705,7 @@
           },
           "direction": "Marcos Paz",
           "updateMethod": "Estimado",
-          "updatedAt": "2026-11-29T17:56:16Z",
+          "updatedAt": "2026-11-30T22:41:03Z",
           "services": [
             {
               "id": 227,
@@ -1843,7 +1843,7 @@
           },
           "direction": "Navarro",
           "updateMethod": "API",
-          "updatedAt": "2026-11-29T17:56:15Z",
+          "updatedAt": "2026-11-30T22:41:02Z",
           "services": [
             {
               "id": 1,
@@ -4568,7 +4568,7 @@
           },
           "direction": "Primera Junta",
           "updateMethod": "API",
-          "updatedAt": "2026-11-29T17:56:15Z",
+          "updatedAt": "2026-11-30T22:41:02Z",
           "services": [
             {
               "id": 16,
@@ -7081,7 +7081,7 @@
           },
           "direction": "Navarro",
           "updateMethod": "API",
-          "updatedAt": "2026-11-29T17:56:15Z",
+          "updatedAt": "2026-11-30T22:41:02Z",
           "services": [
             {
               "id": 31,
@@ -10656,7 +10656,7 @@
           },
           "direction": "Primera Junta",
           "updateMethod": "API",
-          "updatedAt": "2026-11-29T17:56:15Z",
+          "updatedAt": "2026-11-30T22:41:02Z",
           "services": [
             {
               "id": 51,
@@ -13949,7 +13949,7 @@
           },
           "direction": "Navarro",
           "updateMethod": "API",
-          "updatedAt": "2026-11-29T17:56:15Z",
+          "updatedAt": "2026-11-30T22:41:02Z",
           "services": [
             {
               "id": 71,
@@ -17331,7 +17331,7 @@
           },
           "direction": "Primera Junta",
           "updateMethod": "API",
-          "updatedAt": "2026-11-29T17:56:15Z",
+          "updatedAt": "2026-11-30T22:41:02Z",
           "services": [
             {
               "id": 90,
@@ -20462,7 +20462,7 @@
           },
           "direction": "González Catán",
           "updateMethod": "API",
-          "updatedAt": "2026-11-29T17:56:16Z",
+          "updatedAt": "2026-11-30T22:41:03Z",
           "services": [
             {
               "id": 229,
@@ -20659,7 +20659,7 @@
           },
           "direction": "Lozano",
           "updateMethod": "API",
-          "updatedAt": "2026-11-29T17:56:16Z",
+          "updatedAt": "2026-11-30T22:41:03Z",
           "services": [
             {
               "id": 233,
@@ -20856,7 +20856,7 @@
           },
           "direction": "González Catán",
           "updateMethod": "API",
-          "updatedAt": "2026-11-29T17:56:16Z",
+          "updatedAt": "2026-11-30T22:41:03Z",
           "services": [
             {
               "id": 237,
@@ -21098,7 +21098,7 @@
           },
           "direction": "Lozano",
           "updateMethod": "API",
-          "updatedAt": "2026-11-29T17:56:16Z",
+          "updatedAt": "2026-11-30T22:41:03Z",
           "services": [
             {
               "id": 243,
@@ -21340,7 +21340,7 @@
           },
           "direction": "González Catán",
           "updateMethod": "API",
-          "updatedAt": "2026-11-29T17:56:16Z",
+          "updatedAt": "2026-11-30T22:41:03Z",
           "services": [
             {
               "id": 249,
@@ -21537,7 +21537,7 @@
           },
           "direction": "Lozano",
           "updateMethod": "API",
-          "updatedAt": "2026-11-29T17:56:16Z",
+          "updatedAt": "2026-11-30T22:41:03Z",
           "services": [
             {
               "id": 253,
@@ -21749,7 +21749,7 @@
           },
           "direction": "Las Heras",
           "updateMethod": "API",
-          "updatedAt": "2026-11-29T17:56:16Z",
+          "updatedAt": "2026-11-30T22:41:03Z",
           "services": [
             {
               "id": 257,
@@ -22284,8 +22284,53 @@
             },
             {
               "id": 266,
-              "name": "2823",
+              "name": "2821",
               "order": 10,
+              "stops": [
+                {
+                  "station": "Merlo",
+                  "normalizedStation": "merlo",
+                  "order": 1,
+                  "minutes": 925
+                },
+                {
+                  "station": "Km 34,5",
+                  "normalizedStation": "km 34 5",
+                  "order": 2,
+                  "minutes": 933
+                },
+                {
+                  "station": "A. Ferrari",
+                  "normalizedStation": "a ferrari",
+                  "order": 3,
+                  "minutes": 938
+                },
+                {
+                  "station": "Mariano Acosta",
+                  "normalizedStation": "mariano acosta",
+                  "order": 4,
+                  "minutes": 949
+                },
+                {
+                  "station": "Maquinista R. Cal",
+                  "normalizedStation": "maquinista r cal",
+                  "order": 5,
+                  "minutes": 953
+                },
+                {
+                  "station": "Marcos Paz",
+                  "normalizedStation": "marcos paz",
+                  "order": 6,
+                  "minutes": 959
+                }
+              ],
+              "origin": "Merlo",
+              "destination": "Marcos Paz"
+            },
+            {
+              "id": 267,
+              "name": "2823",
+              "order": 11,
               "stops": [
                 {
                   "station": "Merlo",
@@ -22346,9 +22391,9 @@
               "destination": "Las Heras"
             },
             {
-              "id": 267,
+              "id": 268,
               "name": "2825",
-              "order": 11,
+              "order": 12,
               "stops": [
                 {
                   "station": "Merlo",
@@ -22409,9 +22454,9 @@
               "destination": "Las Heras"
             },
             {
-              "id": 268,
+              "id": 269,
               "name": "2827",
-              "order": 12,
+              "order": 13,
               "stops": [
                 {
                   "station": "Merlo",
@@ -22472,9 +22517,9 @@
               "destination": "Las Heras"
             },
             {
-              "id": 269,
+              "id": 270,
               "name": "2829",
-              "order": 13,
+              "order": 14,
               "stops": [
                 {
                   "station": "Merlo",
@@ -22517,9 +22562,9 @@
               "destination": "Marcos Paz"
             },
             {
-              "id": 270,
+              "id": 271,
               "name": "2831",
-              "order": 14,
+              "order": 15,
               "stops": [
                 {
                   "station": "Merlo",
@@ -22580,9 +22625,9 @@
               "destination": "Las Heras"
             },
             {
-              "id": 271,
+              "id": 272,
               "name": "2833",
-              "order": 15,
+              "order": 16,
               "stops": [
                 {
                   "station": "Merlo",
@@ -22658,6 +22703,7 @@
                 691,
                 758,
                 837,
+                925,
                 983,
                 1050,
                 1129,
@@ -22680,6 +22726,7 @@
                 699,
                 766,
                 845,
+                933,
                 991,
                 1058,
                 1137,
@@ -22702,6 +22749,7 @@
                 704,
                 771,
                 850,
+                938,
                 996,
                 1063,
                 1142,
@@ -22724,6 +22772,7 @@
                 709,
                 776,
                 855,
+                949,
                 1001,
                 1068,
                 1147,
@@ -22746,6 +22795,7 @@
                 713,
                 780,
                 859,
+                953,
                 1005,
                 1072,
                 1151,
@@ -22768,6 +22818,7 @@
                 720,
                 791,
                 866,
+                959,
                 1012,
                 1083,
                 1158,
@@ -22843,10 +22894,10 @@
           },
           "direction": "Merlo",
           "updateMethod": "API",
-          "updatedAt": "2026-11-29T17:56:16Z",
+          "updatedAt": "2026-11-30T22:41:03Z",
           "services": [
             {
-              "id": 272,
+              "id": 273,
               "name": "2804",
               "order": 1,
               "stops": [
@@ -22909,7 +22960,7 @@
               "destination": "Merlo"
             },
             {
-              "id": 273,
+              "id": 274,
               "name": "2808",
               "order": 2,
               "stops": [
@@ -22972,7 +23023,7 @@
               "destination": "Merlo"
             },
             {
-              "id": 274,
+              "id": 275,
               "name": "2810",
               "order": 3,
               "stops": [
@@ -23035,7 +23086,7 @@
               "destination": "Merlo"
             },
             {
-              "id": 275,
+              "id": 276,
               "name": "2812",
               "order": 4,
               "stops": [
@@ -23098,7 +23149,7 @@
               "destination": "Merlo"
             },
             {
-              "id": 276,
+              "id": 277,
               "name": "2816",
               "order": 5,
               "stops": [
@@ -23161,7 +23212,7 @@
               "destination": "Merlo"
             },
             {
-              "id": 277,
+              "id": 278,
               "name": "2818",
               "order": 6,
               "stops": [
@@ -23224,7 +23275,7 @@
               "destination": "Merlo"
             },
             {
-              "id": 278,
+              "id": 279,
               "name": "2820",
               "order": 7,
               "stops": [
@@ -23287,7 +23338,7 @@
               "destination": "Merlo"
             },
             {
-              "id": 279,
+              "id": 280,
               "name": "2824",
               "order": 8,
               "stops": [
@@ -23350,7 +23401,7 @@
               "destination": "Merlo"
             },
             {
-              "id": 280,
+              "id": 281,
               "name": "2826",
               "order": 9,
               "stops": [
@@ -23413,7 +23464,7 @@
               "destination": "Merlo"
             },
             {
-              "id": 281,
+              "id": 282,
               "name": "2828",
               "order": 10,
               "stops": [
@@ -23476,7 +23527,7 @@
               "destination": "Merlo"
             },
             {
-              "id": 282,
+              "id": 283,
               "name": "2832",
               "order": 11,
               "stops": [
@@ -23539,7 +23590,7 @@
               "destination": "Merlo"
             },
             {
-              "id": 283,
+              "id": 284,
               "name": "2834",
               "order": 12,
               "stops": [
@@ -23784,10 +23835,10 @@
           },
           "direction": "Las Heras",
           "updateMethod": "API",
-          "updatedAt": "2026-11-29T17:56:16Z",
+          "updatedAt": "2026-11-30T22:41:03Z",
           "services": [
             {
-              "id": 284,
+              "id": 285,
               "name": "2801",
               "order": 1,
               "stops": [
@@ -23850,7 +23901,7 @@
               "destination": "Las Heras"
             },
             {
-              "id": 285,
+              "id": 286,
               "name": "2803",
               "order": 2,
               "stops": [
@@ -23913,7 +23964,7 @@
               "destination": "Las Heras"
             },
             {
-              "id": 286,
+              "id": 287,
               "name": "2805",
               "order": 3,
               "stops": [
@@ -23958,7 +24009,7 @@
               "destination": "Marcos Paz"
             },
             {
-              "id": 287,
+              "id": 288,
               "name": "2807",
               "order": 4,
               "stops": [
@@ -24021,7 +24072,7 @@
               "destination": "Las Heras"
             },
             {
-              "id": 288,
+              "id": 289,
               "name": "2809",
               "order": 5,
               "stops": [
@@ -24084,7 +24135,7 @@
               "destination": "Las Heras"
             },
             {
-              "id": 289,
+              "id": 290,
               "name": "2811",
               "order": 6,
               "stops": [
@@ -24147,7 +24198,7 @@
               "destination": "Las Heras"
             },
             {
-              "id": 290,
+              "id": 291,
               "name": "2813",
               "order": 7,
               "stops": [
@@ -24192,7 +24243,7 @@
               "destination": "Marcos Paz"
             },
             {
-              "id": 291,
+              "id": 292,
               "name": "2815",
               "order": 8,
               "stops": [
@@ -24255,7 +24306,7 @@
               "destination": "Las Heras"
             },
             {
-              "id": 292,
+              "id": 293,
               "name": "2817",
               "order": 9,
               "stops": [
@@ -24318,7 +24369,7 @@
               "destination": "Las Heras"
             },
             {
-              "id": 293,
+              "id": 294,
               "name": "2819",
               "order": 10,
               "stops": [
@@ -24381,7 +24432,7 @@
               "destination": "Las Heras"
             },
             {
-              "id": 294,
+              "id": 295,
               "name": "2821",
               "order": 11,
               "stops": [
@@ -24426,7 +24477,7 @@
               "destination": "Marcos Paz"
             },
             {
-              "id": 295,
+              "id": 296,
               "name": "2823",
               "order": 12,
               "stops": [
@@ -24489,7 +24540,7 @@
               "destination": "Las Heras"
             },
             {
-              "id": 296,
+              "id": 297,
               "name": "2825",
               "order": 13,
               "stops": [
@@ -24552,7 +24603,7 @@
               "destination": "Las Heras"
             },
             {
-              "id": 297,
+              "id": 298,
               "name": "2827",
               "order": 14,
               "stops": [
@@ -24615,7 +24666,7 @@
               "destination": "Las Heras"
             },
             {
-              "id": 298,
+              "id": 299,
               "name": "2829",
               "order": 15,
               "stops": [
@@ -24660,7 +24711,7 @@
               "destination": "Marcos Paz"
             },
             {
-              "id": 299,
+              "id": 300,
               "name": "2831",
               "order": 16,
               "stops": [
@@ -24723,7 +24774,7 @@
               "destination": "Las Heras"
             },
             {
-              "id": 300,
+              "id": 301,
               "name": "2833",
               "order": 17,
               "stops": [
@@ -25001,10 +25052,10 @@
           },
           "direction": "Merlo",
           "updateMethod": "API",
-          "updatedAt": "2026-11-29T17:56:16Z",
+          "updatedAt": "2026-11-30T22:41:03Z",
           "services": [
             {
-              "id": 301,
+              "id": 302,
               "name": "2802",
               "order": 1,
               "stops": [
@@ -25067,7 +25118,7 @@
               "destination": "Merlo"
             },
             {
-              "id": 302,
+              "id": 303,
               "name": "2804",
               "order": 2,
               "stops": [
@@ -25130,7 +25181,7 @@
               "destination": "Merlo"
             },
             {
-              "id": 303,
+              "id": 304,
               "name": "2808",
               "order": 3,
               "stops": [
@@ -25193,7 +25244,7 @@
               "destination": "Merlo"
             },
             {
-              "id": 304,
+              "id": 305,
               "name": "2810",
               "order": 4,
               "stops": [
@@ -25256,7 +25307,7 @@
               "destination": "Merlo"
             },
             {
-              "id": 305,
+              "id": 306,
               "name": "2812",
               "order": 5,
               "stops": [
@@ -25319,7 +25370,7 @@
               "destination": "Merlo"
             },
             {
-              "id": 306,
+              "id": 307,
               "name": "2816",
               "order": 6,
               "stops": [
@@ -25382,7 +25433,7 @@
               "destination": "Merlo"
             },
             {
-              "id": 307,
+              "id": 308,
               "name": "2818",
               "order": 7,
               "stops": [
@@ -25445,7 +25496,7 @@
               "destination": "Merlo"
             },
             {
-              "id": 308,
+              "id": 309,
               "name": "2820",
               "order": 8,
               "stops": [
@@ -25508,7 +25559,7 @@
               "destination": "Merlo"
             },
             {
-              "id": 309,
+              "id": 310,
               "name": "2824",
               "order": 9,
               "stops": [
@@ -25571,7 +25622,7 @@
               "destination": "Merlo"
             },
             {
-              "id": 310,
+              "id": 311,
               "name": "2826",
               "order": 10,
               "stops": [
@@ -25634,7 +25685,7 @@
               "destination": "Merlo"
             },
             {
-              "id": 311,
+              "id": 312,
               "name": "2828",
               "order": 11,
               "stops": [
@@ -25697,7 +25748,7 @@
               "destination": "Merlo"
             },
             {
-              "id": 312,
+              "id": 313,
               "name": "2832",
               "order": 12,
               "stops": [
@@ -25760,7 +25811,7 @@
               "destination": "Merlo"
             },
             {
-              "id": 313,
+              "id": 314,
               "name": "2834",
               "order": 13,
               "stops": [
@@ -26014,10 +26065,10 @@
           },
           "direction": "Las Heras",
           "updateMethod": "API",
-          "updatedAt": "2026-11-29T17:56:16Z",
+          "updatedAt": "2026-11-30T22:41:03Z",
           "services": [
             {
-              "id": 314,
+              "id": 315,
               "name": "2801",
               "order": 1,
               "stops": [
@@ -26080,7 +26131,7 @@
               "destination": "Las Heras"
             },
             {
-              "id": 315,
+              "id": 316,
               "name": "2803",
               "order": 2,
               "stops": [
@@ -26143,7 +26194,7 @@
               "destination": "Las Heras"
             },
             {
-              "id": 316,
+              "id": 317,
               "name": "2805",
               "order": 3,
               "stops": [
@@ -26188,7 +26239,7 @@
               "destination": "Marcos Paz"
             },
             {
-              "id": 317,
+              "id": 318,
               "name": "2807",
               "order": 4,
               "stops": [
@@ -26251,7 +26302,7 @@
               "destination": "Las Heras"
             },
             {
-              "id": 318,
+              "id": 319,
               "name": "2809",
               "order": 5,
               "stops": [
@@ -26314,7 +26365,7 @@
               "destination": "Las Heras"
             },
             {
-              "id": 319,
+              "id": 320,
               "name": "2811",
               "order": 6,
               "stops": [
@@ -26377,7 +26428,7 @@
               "destination": "Las Heras"
             },
             {
-              "id": 320,
+              "id": 321,
               "name": "2813",
               "order": 7,
               "stops": [
@@ -26422,7 +26473,7 @@
               "destination": "Marcos Paz"
             },
             {
-              "id": 321,
+              "id": 322,
               "name": "2815",
               "order": 8,
               "stops": [
@@ -26485,7 +26536,7 @@
               "destination": "Las Heras"
             },
             {
-              "id": 322,
+              "id": 323,
               "name": "2817",
               "order": 9,
               "stops": [
@@ -26548,7 +26599,7 @@
               "destination": "Las Heras"
             },
             {
-              "id": 323,
+              "id": 324,
               "name": "2819",
               "order": 10,
               "stops": [
@@ -26611,7 +26662,7 @@
               "destination": "Las Heras"
             },
             {
-              "id": 324,
+              "id": 325,
               "name": "2821",
               "order": 11,
               "stops": [
@@ -26656,7 +26707,7 @@
               "destination": "Marcos Paz"
             },
             {
-              "id": 325,
+              "id": 326,
               "name": "2823",
               "order": 12,
               "stops": [
@@ -26719,7 +26770,7 @@
               "destination": "Las Heras"
             },
             {
-              "id": 326,
+              "id": 327,
               "name": "2825",
               "order": 13,
               "stops": [
@@ -26782,7 +26833,7 @@
               "destination": "Las Heras"
             },
             {
-              "id": 327,
+              "id": 328,
               "name": "2827",
               "order": 14,
               "stops": [
@@ -26845,7 +26896,7 @@
               "destination": "Las Heras"
             },
             {
-              "id": 328,
+              "id": 329,
               "name": "2829",
               "order": 15,
               "stops": [
@@ -26890,7 +26941,7 @@
               "destination": "Marcos Paz"
             },
             {
-              "id": 329,
+              "id": 330,
               "name": "2831",
               "order": 16,
               "stops": [
@@ -26953,7 +27004,7 @@
               "destination": "Las Heras"
             },
             {
-              "id": 330,
+              "id": 331,
               "name": "2833",
               "order": 17,
               "stops": [
@@ -27231,10 +27282,10 @@
           },
           "direction": "Merlo",
           "updateMethod": "API",
-          "updatedAt": "2026-11-29T17:56:16Z",
+          "updatedAt": "2026-11-30T22:41:03Z",
           "services": [
             {
-              "id": 331,
+              "id": 332,
               "name": "2802",
               "order": 1,
               "stops": [
@@ -27297,7 +27348,7 @@
               "destination": "Merlo"
             },
             {
-              "id": 332,
+              "id": 333,
               "name": "2804",
               "order": 2,
               "stops": [
@@ -27360,7 +27411,7 @@
               "destination": "Merlo"
             },
             {
-              "id": 333,
+              "id": 334,
               "name": "2808",
               "order": 3,
               "stops": [
@@ -27423,7 +27474,7 @@
               "destination": "Merlo"
             },
             {
-              "id": 334,
+              "id": 335,
               "name": "2810",
               "order": 4,
               "stops": [
@@ -27486,7 +27537,7 @@
               "destination": "Merlo"
             },
             {
-              "id": 335,
+              "id": 336,
               "name": "2812",
               "order": 5,
               "stops": [
@@ -27549,7 +27600,7 @@
               "destination": "Merlo"
             },
             {
-              "id": 336,
+              "id": 337,
               "name": "2816",
               "order": 6,
               "stops": [
@@ -27612,7 +27663,7 @@
               "destination": "Merlo"
             },
             {
-              "id": 337,
+              "id": 338,
               "name": "2818",
               "order": 7,
               "stops": [
@@ -27675,7 +27726,7 @@
               "destination": "Merlo"
             },
             {
-              "id": 338,
+              "id": 339,
               "name": "2820",
               "order": 8,
               "stops": [
@@ -27738,7 +27789,7 @@
               "destination": "Merlo"
             },
             {
-              "id": 339,
+              "id": 340,
               "name": "2824",
               "order": 9,
               "stops": [
@@ -27801,7 +27852,7 @@
               "destination": "Merlo"
             },
             {
-              "id": 340,
+              "id": 341,
               "name": "2826",
               "order": 10,
               "stops": [
@@ -27864,7 +27915,7 @@
               "destination": "Merlo"
             },
             {
-              "id": 341,
+              "id": 342,
               "name": "2828",
               "order": 11,
               "stops": [
@@ -27927,7 +27978,7 @@
               "destination": "Merlo"
             },
             {
-              "id": 342,
+              "id": 343,
               "name": "2832",
               "order": 12,
               "stops": [
@@ -27990,7 +28041,7 @@
               "destination": "Merlo"
             },
             {
-              "id": 343,
+              "id": 344,
               "name": "2834",
               "order": 13,
               "stops": [
@@ -28276,7 +28327,7 @@
           },
           "direction": "Marcos Paz",
           "updateMethod": "Estimado",
-          "updatedAt": "2026-11-29T17:56:15Z",
+          "updatedAt": "2026-11-30T22:41:02Z",
           "services": [
             {
               "id": 109,
@@ -29306,7 +29357,7 @@
           },
           "direction": "Villars",
           "updateMethod": "Estimado",
-          "updatedAt": "2026-11-29T17:56:15Z",
+          "updatedAt": "2026-11-30T22:41:02Z",
           "services": [
             {
               "id": 113,
@@ -30541,7 +30592,7 @@
           },
           "direction": "Marcos Paz",
           "updateMethod": "Estimado",
-          "updatedAt": "2026-11-29T17:56:15Z",
+          "updatedAt": "2026-11-30T22:41:02Z",
           "services": [
             {
               "id": 128,
@@ -32186,7 +32237,7 @@
           },
           "direction": "Villars",
           "updateMethod": "Estimado",
-          "updatedAt": "2026-11-29T17:56:15Z",
+          "updatedAt": "2026-11-30T22:41:02Z",
           "services": [
             {
               "id": 135,
@@ -33626,7 +33677,7 @@
           },
           "direction": "Marcos Paz",
           "updateMethod": "Estimado",
-          "updatedAt": "2026-11-29T17:56:15Z",
+          "updatedAt": "2026-11-30T22:41:03Z",
           "services": [
             {
               "id": 166,
@@ -34656,7 +34707,7 @@
           },
           "direction": "Villars",
           "updateMethod": "Estimado",
-          "updatedAt": "2026-11-29T17:56:15Z",
+          "updatedAt": "2026-11-30T22:41:03Z",
           "services": [
             {
               "id": 170,
@@ -35891,7 +35942,7 @@
           },
           "direction": "Mariano Acosta",
           "updateMethod": "Manual",
-          "updatedAt": "2026-11-29T17:56:15Z",
+          "updatedAt": "2026-11-30T22:41:03Z",
           "services": [
             {
               "id": 165,
@@ -35982,7 +36033,7 @@
           },
           "direction": "Marcos Paz",
           "updateMethod": "Estimado",
-          "updatedAt": "2026-11-29T17:56:15Z",
+          "updatedAt": "2026-11-30T22:41:02Z",
           "services": [
             {
               "id": 118,
@@ -36854,7 +36905,7 @@
           },
           "direction": "Plomer",
           "updateMethod": "Estimado",
-          "updatedAt": "2026-11-29T17:56:15Z",
+          "updatedAt": "2026-11-30T22:41:02Z",
           "services": [
             {
               "id": 120,
@@ -37423,7 +37474,7 @@
           },
           "direction": "Marcos Paz",
           "updateMethod": "Estimado",
-          "updatedAt": "2026-11-29T17:56:15Z",
+          "updatedAt": "2026-11-30T22:41:02Z",
           "services": [
             {
               "id": 141,
@@ -38295,7 +38346,7 @@
           },
           "direction": "Plomer",
           "updateMethod": "Estimado",
-          "updatedAt": "2026-11-29T17:56:15Z",
+          "updatedAt": "2026-11-30T22:41:02Z",
           "services": [
             {
               "id": 143,
@@ -39710,7 +39761,7 @@
           },
           "direction": "Marcos Paz",
           "updateMethod": "Estimado",
-          "updatedAt": "2026-11-29T17:56:15Z",
+          "updatedAt": "2026-11-30T22:41:03Z",
           "services": [
             {
               "id": 175,
@@ -40582,7 +40633,7 @@
           },
           "direction": "Plomer",
           "updateMethod": "Estimado",
-          "updatedAt": "2026-11-29T17:56:15Z",
+          "updatedAt": "2026-11-30T22:41:03Z",
           "services": [
             {
               "id": 177,
@@ -41151,7 +41202,7 @@
           },
           "direction": "General Las Heras",
           "updateMethod": "Estimado",
-          "updatedAt": "2026-11-29T17:56:15Z",
+          "updatedAt": "2026-11-30T22:41:02Z",
           "services": [
             {
               "id": 121,
@@ -41624,7 +41675,7 @@
           },
           "direction": "Villars",
           "updateMethod": "Estimado",
-          "updatedAt": "2026-11-29T17:56:15Z",
+          "updatedAt": "2026-11-30T22:41:02Z",
           "services": [
             {
               "id": 123,
@@ -42097,7 +42148,7 @@
           },
           "direction": "General Las Heras",
           "updateMethod": "Estimado",
-          "updatedAt": "2026-11-29T17:56:15Z",
+          "updatedAt": "2026-11-30T22:41:02Z",
           "services": [
             {
               "id": 147,
@@ -43038,7 +43089,7 @@
           },
           "direction": "Villars",
           "updateMethod": "Estimado",
-          "updatedAt": "2026-11-29T17:56:15Z",
+          "updatedAt": "2026-11-30T22:41:02Z",
           "services": [
             {
               "id": 152,
@@ -44291,7 +44342,7 @@
           },
           "direction": "General Las Heras",
           "updateMethod": "Estimado",
-          "updatedAt": "2026-11-29T17:56:15Z",
+          "updatedAt": "2026-11-30T22:41:03Z",
           "services": [
             {
               "id": 178,
@@ -44764,7 +44815,7 @@
           },
           "direction": "Villars",
           "updateMethod": "Estimado",
-          "updatedAt": "2026-11-29T17:56:15Z",
+          "updatedAt": "2026-11-30T22:41:03Z",
           "services": [
             {
               "id": 180,
@@ -45237,7 +45288,7 @@
           },
           "direction": "General Las Heras",
           "updateMethod": "Estimado",
-          "updatedAt": "2026-11-29T17:56:15Z",
+          "updatedAt": "2026-11-30T22:41:02Z",
           "services": [
             {
               "id": 125,
@@ -45708,7 +45759,7 @@
           },
           "direction": "Plomer",
           "updateMethod": "Estimado",
-          "updatedAt": "2026-11-29T17:56:15Z",
+          "updatedAt": "2026-11-30T22:41:02Z",
           "services": [
             {
               "id": 126,
@@ -46370,7 +46421,7 @@
           },
           "direction": "General Las Heras",
           "updateMethod": "Estimado",
-          "updatedAt": "2026-11-29T17:56:15Z",
+          "updatedAt": "2026-11-30T22:41:02Z",
           "services": [
             {
               "id": 159,
@@ -47307,7 +47358,7 @@
           },
           "direction": "Plomer",
           "updateMethod": "Estimado",
-          "updatedAt": "2026-11-29T17:56:15Z",
+          "updatedAt": "2026-11-30T22:41:03Z",
           "services": [
             {
               "id": 162,
@@ -47969,7 +48020,7 @@
           },
           "direction": "General Las Heras",
           "updateMethod": "Estimado",
-          "updatedAt": "2026-11-29T17:56:15Z",
+          "updatedAt": "2026-11-30T22:41:03Z",
           "services": [
             {
               "id": 182,
@@ -48440,7 +48491,7 @@
           },
           "direction": "Plomer",
           "updateMethod": "Estimado",
-          "updatedAt": "2026-11-29T17:56:15Z",
+          "updatedAt": "2026-11-30T22:41:03Z",
           "services": [
             {
               "id": 183,
@@ -49102,7 +49153,7 @@
           },
           "direction": "Marcos Paz",
           "updateMethod": "Manual",
-          "updatedAt": "2026-11-29T17:56:15Z",
+          "updatedAt": "2026-11-30T22:41:03Z",
           "services": [
             {
               "id": 164,

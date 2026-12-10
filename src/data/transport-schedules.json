@@ -4,8 +4,8 @@
   "source": {
     "repository": "https://github.com/SolarisPKN/SolarisPKN-Transport",
     "databasePath": "horarios.db",
-    "databaseSha256": "502f9406f654a27103de068ace07ffe8935acf15da415856da35a78766fc1ba6",
-    "updatedAt": "2026-11-30T22:41:03Z"
+    "databaseSha256": "6e70d1c9c2944cc3182513e7d479af95e4829d67570bc66da927da7ec7ec80dc",
+    "updatedAt": "2026-12-10T00:10:13Z"
   },
   "stats": {
     "routes": 6,
@@ -31,7 +31,7 @@
           },
           "direction": "Cañuelas",
           "updateMethod": "Estimado",
-          "updatedAt": "2026-11-30T22:41:03Z",
+          "updatedAt": "2026-12-10T00:10:13Z",
           "services": [
             {
               "id": 185,
@@ -172,7 +172,7 @@
           },
           "direction": "Marcos Paz",
           "updateMethod": "Estimado",
-          "updatedAt": "2026-11-30T22:41:03Z",
+          "updatedAt": "2026-12-10T00:10:13Z",
           "services": [
             {
               "id": 189,
@@ -299,7 +299,7 @@
           },
           "direction": "Cañuelas",
           "updateMethod": "Estimado",
-          "updatedAt": "2026-11-30T22:41:03Z",
+          "updatedAt": "2026-12-10T00:10:13Z",
           "services": [
             {
               "id": 193,
@@ -486,7 +486,7 @@
           },
           "direction": "Marcos Paz",
           "updateMethod": "Estimado",
-          "updatedAt": "2026-11-30T22:41:03Z",
+          "updatedAt": "2026-12-10T00:10:13Z",
           "services": [
             {
               "id": 199,
@@ -659,7 +659,7 @@
           },
           "direction": "Cañuelas",
           "updateMethod": "Estimado",
-          "updatedAt": "2026-11-30T22:41:03Z",
+          "updatedAt": "2026-12-10T00:10:13Z",
           "services": [
             {
               "id": 205,
@@ -800,7 +800,7 @@
           },
           "direction": "Marcos Paz",
           "updateMethod": "Estimado",
-          "updatedAt": "2026-11-30T22:41:03Z",
+          "updatedAt": "2026-12-10T00:10:13Z",
           "services": [
             {
               "id": 209,
@@ -942,7 +942,7 @@
           },
           "direction": "Luján",
           "updateMethod": "Manual",
-          "updatedAt": "2026-11-30T22:41:03Z",
+          "updatedAt": "2026-12-10T00:10:13Z",
           "services": [
             {
               "id": 213,
@@ -1079,7 +1079,7 @@
           },
           "direction": "Marcos Paz",
           "updateMethod": "Estimado",
-          "updatedAt": "2026-11-30T22:41:03Z",
+          "updatedAt": "2026-12-10T00:10:13Z",
           "services": [
             {
               "id": 215,
@@ -1202,7 +1202,7 @@
           },
           "direction": "Luján",
           "updateMethod": "Manual",
-          "updatedAt": "2026-11-30T22:41:03Z",
+          "updatedAt": "2026-12-10T00:10:13Z",
           "services": [
             {
               "id": 217,
@@ -1413,7 +1413,7 @@
           },
           "direction": "Marcos Paz",
           "updateMethod": "Estimado",
-          "updatedAt": "2026-11-30T22:41:03Z",
+          "updatedAt": "2026-12-10T00:10:13Z",
           "services": [
             {
               "id": 221,
@@ -1568,7 +1568,7 @@
           },
           "direction": "Luján",
           "updateMethod": "Manual",
-          "updatedAt": "2026-11-30T22:41:03Z",
+          "updatedAt": "2026-12-10T00:10:13Z",
           "services": [
             {
               "id": 225,
@@ -1705,7 +1705,7 @@
           },
           "direction": "Marcos Paz",
           "updateMethod": "Estimado",
-          "updatedAt": "2026-11-30T22:41:03Z",
+          "updatedAt": "2026-12-10T00:10:13Z",
           "services": [
             {
               "id": 227,
@@ -1843,7 +1843,7 @@
           },
           "direction": "Navarro",
           "updateMethod": "API",
-          "updatedAt": "2026-11-30T22:41:02Z",
+          "updatedAt": "2026-12-10T00:10:13Z",
           "services": [
             {
               "id": 1,
@@ -4568,7 +4568,7 @@
           },
           "direction": "Primera Junta",
           "updateMethod": "API",
-          "updatedAt": "2026-11-30T22:41:02Z",
+          "updatedAt": "2026-12-10T00:10:13Z",
           "services": [
             {
               "id": 16,
@@ -7081,7 +7081,7 @@
           },
           "direction": "Navarro",
           "updateMethod": "API",
-          "updatedAt": "2026-11-30T22:41:02Z",
+          "updatedAt": "2026-12-10T00:10:13Z",
           "services": [
             {
               "id": 31,
@@ -10656,7 +10656,7 @@
           },
           "direction": "Primera Junta",
           "updateMethod": "API",
-          "updatedAt": "2026-11-30T22:41:02Z",
+          "updatedAt": "2026-12-10T00:10:13Z",
           "services": [
             {
               "id": 51,
@@ -13949,7 +13949,7 @@
           },
           "direction": "Navarro",
           "updateMethod": "API",
-          "updatedAt": "2026-11-30T22:41:02Z",
+          "updatedAt": "2026-12-10T00:10:13Z",
           "services": [
             {
               "id": 71,
@@ -17331,7 +17331,7 @@
           },
           "direction": "Primera Junta",
           "updateMethod": "API",
-          "updatedAt": "2026-11-30T22:41:02Z",
+          "updatedAt": "2026-12-10T00:10:13Z",
           "services": [
             {
               "id": 90,
@@ -20462,7 +20462,7 @@
           },
           "direction": "González Catán",
           "updateMethod": "API",
-          "updatedAt": "2026-11-30T22:41:03Z",
+          "updatedAt": "2026-12-10T00:10:13Z",
           "services": [
             {
               "id": 229,
@@ -20659,7 +20659,7 @@
           },
           "direction": "Lozano",
           "updateMethod": "API",
-          "updatedAt": "2026-11-30T22:41:03Z",
+          "updatedAt": "2026-12-10T00:10:13Z",
           "services": [
             {
               "id": 233,
@@ -20856,7 +20856,7 @@
           },
           "direction": "González Catán",
           "updateMethod": "API",
-          "updatedAt": "2026-11-30T22:41:03Z",
+          "updatedAt": "2026-12-10T00:10:13Z",
           "services": [
             {
               "id": 237,
@@ -21098,7 +21098,7 @@
           },
           "direction": "Lozano",
           "updateMethod": "API",
-          "updatedAt": "2026-11-30T22:41:03Z",
+          "updatedAt": "2026-12-10T00:10:13Z",
           "services": [
             {
               "id": 243,
@@ -21340,7 +21340,7 @@
           },
           "direction": "González Catán",
           "updateMethod": "API",
-          "updatedAt": "2026-11-30T22:41:03Z",
+          "updatedAt": "2026-12-10T00:10:13Z",
           "services": [
             {
               "id": 249,
@@ -21537,7 +21537,7 @@
           },
           "direction": "Lozano",
           "updateMethod": "API",
-          "updatedAt": "2026-11-30T22:41:03Z",
+          "updatedAt": "2026-12-10T00:10:13Z",
           "services": [
             {
               "id": 253,
@@ -21749,7 +21749,7 @@
           },
           "direction": "Las Heras",
           "updateMethod": "API",
-          "updatedAt": "2026-11-30T22:41:03Z",
+          "updatedAt": "2026-12-10T00:10:13Z",
           "services": [
             {
               "id": 257,
@@ -22894,7 +22894,7 @@
           },
           "direction": "Merlo",
           "updateMethod": "API",
-          "updatedAt": "2026-11-30T22:41:03Z",
+          "updatedAt": "2026-12-10T00:10:13Z",
           "services": [
             {
               "id": 273,
@@ -23835,7 +23835,7 @@
           },
           "direction": "Las Heras",
           "updateMethod": "API",
-          "updatedAt": "2026-11-30T22:41:03Z",
+          "updatedAt": "2026-12-10T00:10:13Z",
           "services": [
             {
               "id": 285,
@@ -25052,7 +25052,7 @@
           },
           "direction": "Merlo",
           "updateMethod": "API",
-          "updatedAt": "2026-11-30T22:41:03Z",
+          "updatedAt": "2026-12-10T00:10:13Z",
           "services": [
             {
               "id": 302,
@@ -26065,7 +26065,7 @@
           },
           "direction": "Las Heras",
           "updateMethod": "API",
-          "updatedAt": "2026-11-30T22:41:03Z",
+          "updatedAt": "2026-12-10T00:10:13Z",
           "services": [
             {
               "id": 315,
@@ -27282,7 +27282,7 @@
           },
           "direction": "Merlo",
           "updateMethod": "API",
-          "updatedAt": "2026-11-30T22:41:03Z",
+          "updatedAt": "2026-12-10T00:10:13Z",
           "services": [
             {
               "id": 332,
@@ -28327,7 +28327,7 @@
           },
           "direction": "Marcos Paz",
           "updateMethod": "Estimado",
-          "updatedAt": "2026-11-30T22:41:02Z",
+          "updatedAt": "2026-12-10T00:10:13Z",
           "services": [
             {
               "id": 109,
@@ -29357,7 +29357,7 @@
           },
           "direction": "Villars",
           "updateMethod": "Estimado",
-          "updatedAt": "2026-11-30T22:41:02Z",
+          "updatedAt": "2026-12-10T00:10:13Z",
           "services": [
             {
               "id": 113,
@@ -30592,7 +30592,7 @@
           },
           "direction": "Marcos Paz",
           "updateMethod": "Estimado",
-          "updatedAt": "2026-11-30T22:41:02Z",
+          "updatedAt": "2026-12-10T00:10:13Z",
           "services": [
             {
               "id": 128,
@@ -32237,7 +32237,7 @@
           },
           "direction": "Villars",
           "updateMethod": "Estimado",
-          "updatedAt": "2026-11-30T22:41:02Z",
+          "updatedAt": "2026-12-10T00:10:13Z",
           "services": [
             {
               "id": 135,
@@ -33677,7 +33677,7 @@
           },
           "direction": "Marcos Paz",
           "updateMethod": "Estimado",
-          "updatedAt": "2026-11-30T22:41:03Z",
+          "updatedAt": "2026-12-10T00:10:13Z",
           "services": [
             {
               "id": 166,
@@ -34707,7 +34707,7 @@
           },
           "direction": "Villars",
           "updateMethod": "Estimado",
-          "updatedAt": "2026-11-30T22:41:03Z",
+          "updatedAt": "2026-12-10T00:10:13Z",
           "services": [
             {
               "id": 170,
@@ -35942,7 +35942,7 @@
           },
           "direction": "Mariano Acosta",
           "updateMethod": "Manual",
-          "updatedAt": "2026-11-30T22:41:03Z",
+          "updatedAt": "2026-12-10T00:10:13Z",
           "services": [
             {
               "id": 165,
@@ -36033,7 +36033,7 @@
           },
           "direction": "Marcos Paz",
           "updateMethod": "Estimado",
-          "updatedAt": "2026-11-30T22:41:02Z",
+          "updatedAt": "2026-12-10T00:10:13Z",
           "services": [
             {
               "id": 118,
@@ -36905,7 +36905,7 @@
           },
           "direction": "Plomer",
           "updateMethod": "Estimado",
-          "updatedAt": "2026-11-30T22:41:02Z",
+          "updatedAt": "2026-12-10T00:10:13Z",
           "services": [
             {
               "id": 120,
@@ -37474,7 +37474,7 @@
           },
           "direction": "Marcos Paz",
           "updateMethod": "Estimado",
-          "updatedAt": "2026-11-30T22:41:02Z",
+          "updatedAt": "2026-12-10T00:10:13Z",
           "services": [
             {
               "id": 141,
@@ -38346,7 +38346,7 @@
           },
           "direction": "Plomer",
           "updateMethod": "Estimado",
-          "updatedAt": "2026-11-30T22:41:02Z",
+          "updatedAt": "2026-12-10T00:10:13Z",
           "services": [
             {
               "id": 143,
@@ -39761,7 +39761,7 @@
           },
           "direction": "Marcos Paz",
           "updateMethod": "Estimado",
-          "updatedAt": "2026-11-30T22:41:03Z",
+          "updatedAt": "2026-12-10T00:10:13Z",
           "services": [
             {
               "id": 175,
@@ -40633,7 +40633,7 @@
           },
           "direction": "Plomer",
           "updateMethod": "Estimado",
-          "updatedAt": "2026-11-30T22:41:03Z",
+          "updatedAt": "2026-12-10T00:10:13Z",
           "services": [
             {
               "id": 177,
@@ -41202,7 +41202,7 @@
           },
           "direction": "General Las Heras",
           "updateMethod": "Estimado",
-          "updatedAt": "2026-11-30T22:41:02Z",
+          "updatedAt": "2026-12-10T00:10:13Z",
           "services": [
             {
               "id": 121,
@@ -41675,7 +41675,7 @@
           },
           "direction": "Villars",
           "updateMethod": "Estimado",
-          "updatedAt": "2026-11-30T22:41:02Z",
+          "updatedAt": "2026-12-10T00:10:13Z",
           "services": [
             {
               "id": 123,
@@ -42148,7 +42148,7 @@
           },
           "direction": "General Las Heras",
           "updateMethod": "Estimado",
-          "updatedAt": "2026-11-30T22:41:02Z",
+          "updatedAt": "2026-12-10T00:10:13Z",
           "services": [
             {
               "id": 147,
@@ -43089,7 +43089,7 @@
           },
           "direction": "Villars",
           "updateMethod": "Estimado",
-          "updatedAt": "2026-11-30T22:41:02Z",
+          "updatedAt": "2026-12-10T00:10:13Z",
           "services": [
             {
               "id": 152,
@@ -44342,7 +44342,7 @@
           },
           "direction": "General Las Heras",
           "updateMethod": "Estimado",
-          "updatedAt": "2026-11-30T22:41:03Z",
+          "updatedAt": "2026-12-10T00:10:13Z",
           "services": [
             {
               "id": 178,
@@ -44815,7 +44815,7 @@
           },
           "direction": "Villars",
           "updateMethod": "Estimado",
-          "updatedAt": "2026-11-30T22:41:03Z",
+          "updatedAt": "2026-12-10T00:10:13Z",
           "services": [
             {
               "id": 180,
@@ -45288,7 +45288,7 @@
           },
           "direction": "General Las Heras",
           "updateMethod": "Estimado",
-          "updatedAt": "2026-11-30T22:41:02Z",
+          "updatedAt": "2026-12-10T00:10:13Z",
           "services": [
             {
               "id": 125,
@@ -45759,7 +45759,7 @@
           },
           "direction": "Plomer",
           "updateMethod": "Estimado",
-          "updatedAt": "2026-11-30T22:41:02Z",
+          "updatedAt": "2026-12-10T00:10:13Z",
           "services": [
             {
               "id": 126,
@@ -46421,7 +46421,7 @@
           },
           "direction": "General Las Heras",
           "updateMethod": "Estimado",
-          "updatedAt": "2026-11-30T22:41:02Z",
+          "updatedAt": "2026-12-10T00:10:13Z",
           "services": [
             {
               "id": 159,
@@ -47358,7 +47358,7 @@
           },
           "direction": "Plomer",
           "updateMethod": "Estimado",
-          "updatedAt": "2026-11-30T22:41:03Z",
+          "updatedAt": "2026-12-10T00:10:13Z",
           "services": [
             {
               "id": 162,
@@ -48020,7 +48020,7 @@
           },
           "direction": "General Las Heras",
           "updateMethod": "Estimado",
-          "updatedAt": "2026-11-30T22:41:03Z",
+          "updatedAt": "2026-12-10T00:10:13Z",
           "services": [
             {
               "id": 182,
@@ -48491,7 +48491,7 @@
           },
           "direction": "Plomer",
           "updateMethod": "Estimado",
-          "updatedAt": "2026-11-30T22:41:03Z",
+          "updatedAt": "2026-12-10T00:10:13Z",
           "services": [
             {
               "id": 183,
@@ -49153,7 +49153,7 @@
           },
           "direction": "Marcos Paz",
           "updateMethod": "Manual",
-          "updatedAt": "2026-11-30T22:41:03Z",
+          "updatedAt": "2026-12-10T00:10:13Z",
           "services": [
             {
               "id": 164,
